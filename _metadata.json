@@ -1,0 +1,46 @@
+{
+  "hash": "c6bfabb9",
+  "configHash": "2481dd00",
+  "lockfileHash": "3846d2aa",
+  "browserHash": "8edf3d4f",
+  "optimized": {
+    "firebase/app": {
+      "src": "../../firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "5f625241",
+      "needsInterop": false
+    },
+    "firebase/auth": {
+      "src": "../../firebase/auth/dist/esm/index.esm.js",
+      "file": "firebase_auth.js",
+      "fileHash": "08866891",
+      "needsInterop": false
+    },
+    "firebase/firestore": {
+      "src": "../../firebase/firestore/dist/esm/index.esm.js",
+      "file": "firebase_firestore.js",
+      "fileHash": "403025b1",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "13b9a541",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "2eee507f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-UKDOEUAN": {
+      "file": "chunk-UKDOEUAN.js"
+    },
+    "chunk-2MKFL3BX": {
+      "file": "chunk-2MKFL3BX.js"
+    }
+  }
+}
